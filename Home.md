@@ -1,6 +1,6 @@
 # Welcome to the ESL Specification Wiki!
 
-This wiki contains the official specification for the ESL format (Embedded Subtitle Language), a rich, human-readable format designed for advanced and expressive subtitle presentations.
+This wiki contains the official specification for the ESL format (Expressive Subtitle Language), a rich, human-readable format designed for advanced and expressive subtitle presentations.
 
 Please navigate through the articles below to understand the format's structure, syntax, and capabilities.
 
